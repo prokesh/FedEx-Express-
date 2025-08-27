@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FedEx - Express Delivery & Logistics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">FedEx</div>
+        <ul class="nav-links">
+            <li><a href="#track">Track</a></li>
+            <li><a href="#ship">Ship</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#locations">Locations</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section: Tracking and Shipping -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Track & Ship with FedEx</h1>
+            <p>Enter your tracking number to review shipping details or get started with fast, reliable delivery.</p>
+            <div class="form-container">
+                <form id="tracking-form">
+                    <input type="text" id="tracking-input" placeholder="Enter FedEx tracking number" required>
+                    <button type="submit">Track</button>
+                </form>
+                <p class="location-prompt">Or find a location near: <input type="text" id="location-input" placeholder="Zip or City, State"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section id="why" class="why-section">
+        <div class="container">
+            <h2>Why Ship with FedEx?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <h3>Reliable & Fast</h3>
+                    <p>Secure and swift delivery worldwide, from major cities to remote locations.</p>
+                </div>
+                <div class="feature">
+                    <h3>Global Reach</h3>
+                    <p>Serving over 220 countries with time-definite services.</p>
+                </div>
+                <div class="feature">
+                    <h3>Money-Back Guarantee</h3>
+                    <p>For select services—ship with confidence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>Simple Shipping for Busy Days</h2>
+            <ul>
+                <li>FedEx One Rate: Two-day shipping at a flat rate (exclusions apply).</li>
+                <li>Mobile App: Create labels, track, and schedule pickups anytime.</li>
+                <li>Easy Returns: No-box, no-label drop-off at FedEx locations.</li>
+                <li>Temperature-Controlled Packaging: Protect perishable items.</li>
+            </ul>
+            <a href="#ship" class="cta-button">Learn More Services</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About FedEx</h2>
+            <p>We're a global logistics leader providing express delivery, e-commerce, and business services. Innovating since 1971 to connect people and possibilities.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FedEx. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Rate Changes</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
